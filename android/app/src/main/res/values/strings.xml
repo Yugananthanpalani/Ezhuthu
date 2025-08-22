@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ezhuthu</string>
+    <string name="title_activity_main">Ezhuthu</string>
+    <string name="package_name">com.Ezhuthu.app</string>
+    <string name="custom_url_scheme">com.Ezhuthu.app</string>
+</resources>
